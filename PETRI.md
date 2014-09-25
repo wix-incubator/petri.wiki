@@ -2,8 +2,6 @@
 
 # Product Experiments Toggles & Reporting Infrastructure
 
-Welcome to [wix](http://www.wix.com) Petri.
-
 Perti is a holistic experiment infrastructure that covers the lifecycle of product experimenting.
 
 Lets start by defining our terminology:
