@@ -10,7 +10,7 @@
     cp -r petri-spring-integration/target/lib .
 ```
   
-* create a 'petri.properties' file
+* create a 'petri.properties' file (values should match your db)
 
 
 ```
