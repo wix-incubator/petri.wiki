@@ -20,7 +20,7 @@
     port : <int>
 ```
 
-* Run the server : `java -jar petri-spring-integration-n-11.19.0-SNAPSHOT.jar`
+* Run the server : `java -jar petri-spring-integration-1.19.0-SNAPSHOT.jar`
 
 </br>
 </br>
