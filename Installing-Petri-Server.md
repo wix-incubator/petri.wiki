@@ -20,7 +20,7 @@ Installing a Petri server is easy:
     port : <int>
 ```
 
-4. Run the server : `java -jar petri-spring-integration-n-11.19.0-SNAPSHOT.jar
+4. Run the server : `java -jar petri-spring-integration-n-11.19.0-SNAPSHOT.jar`
 
 
 
