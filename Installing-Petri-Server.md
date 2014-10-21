@@ -7,6 +7,7 @@ Installing a Petri server is easy:
 ```
     cp petri-spring-integration/target/petri-spring-integration-1.19.0-SNAPSHOT.jar
     cp -r petri-spring-integration/target/lib .
+```
 
 3. create a 'petri.properties' file 
 
