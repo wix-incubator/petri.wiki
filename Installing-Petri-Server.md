@@ -1,3 +1,15 @@
+
+# Pre requisite : Installing the Petri DB:
+Petri requires a db . It has been tested against mysql and h2 . 
+
+* To create the schema:
+
+```
+CREATE TABLE experiments (id INT AUTO_INCREMENT, experiment MEDIUMTEXT, last_update_date BIGINT, orig_id INT,
+PRIMARY KEY(id, last_update_date))
+CREATE TABLE specs (id INT PRIMARY KEY AUTO_INCREMENT, fqn VARCHAR (255) NOT NULL, spec MEDIUMTEXT, UNIQUE KEY (fqn))
+```
+        
 # Installing a Petri server is easy:
 
 * compile the project  
@@ -27,14 +39,3 @@
 </br>
 
 
-# Installing the Petri DB:
-
-* To create the schema:
-
-```
-CREATE TABLE experiments (id INT AUTO_INCREMENT, experiment MEDIUMTEXT, last_update_date BIGINT, orig_id INT,
-PRIMARY KEY(id, last_update_date))
-CREATE TABLE specs (id INT PRIMARY KEY AUTO_INCREMENT, fqn VARCHAR (255) NOT NULL, spec MEDIUMTEXT, UNIQUE KEY (fqn))
-```
-        
-* Petri has been tested against mysql and h2
