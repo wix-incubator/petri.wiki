@@ -10,14 +10,14 @@
     cp -r petri-spring-integration/target/lib .
 ```
   
-* create a 'petri.properties' file (values should match your db)
+* create a 'petri.properties' file (values should match your db  and the port the server will receive rpc calls on )
 
 
 ```
-    username : <username_string>
-    password : <password_string>
-    url : <url_string>
-    port : <int>
+    db.username : <username_string>
+    db.password : <password_string>
+    db.url : <url_string>
+    server.port : <int>
 ```
 
 * Run the server : `java -jar petri-spring-integration-1.19.0-SNAPSHOT.jar`
