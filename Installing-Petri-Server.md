@@ -1,5 +1,4 @@
-
-# Pre requisite : Installing the Petri DB:
+## Pre requisite - Installing the Petri DB:
 Petri requires a db . It has been tested against mysql and h2 . 
 
 * To create the schema:
