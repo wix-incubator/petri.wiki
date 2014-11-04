@@ -33,7 +33,7 @@
     petri.url=http://<sever>:<port>/petri/api    
 ```
 
-* Add those filtrs to you web.xml file 
+* Add the following filters to your web.xml file 
 ```
     <filter>
         <filter-name>laboratoryFilter</filter-name>
