@@ -20,13 +20,13 @@ In order to create and modify experiment you will need to create a backoffice ap
 
 * Create an instance of PetriClient pointing to your Petri Server 
 
-```
+```java
 PetriClient  petriClient = PetriRPCClient.makeFor("http://localhost:9901/petri/api");
 ```
 
 * Create a spec definition for your experiment 
 
-```
+```java
 private  void createSpec(String specKey, List<String> testGroupValues, String scopeName, boolean onlyForLoggedInUsers) {
         petriClient.addSpecs(asList(
                 aNewlyGeneratedExperimentSpec(specKey).
@@ -38,7 +38,7 @@ private  void createSpec(String specKey, List<String> testGroupValues, String sc
 
 * Create an experiment 
 
-```
+```java
 private  void createExperiment(String specKey, List<TestGroup> testGroups, boolean onlyForLoggedIn) {
         DateTime now = new DateTime();
         petriClient.insertExperiment(
