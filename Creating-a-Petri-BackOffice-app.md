@@ -27,11 +27,11 @@ PetriClient  petriClient = PetriRPCClient.makeFor("http://localhost:9901/petri/a
 * Create a spec definition for your experiment 
 
 ```java
-private  void createSpec(String specKey, List<String> testGroupValues, String scopeName, boolean onlyForLoggedInUsers) {
+private  void createSpec(String specKey, List<String> testGroupValues, String scopeName) {
         petriClient.addSpecs(asList(
                 aNewlyGeneratedExperimentSpec(specKey).
                         withTestGroups(testGroupValues).
-                        withScopes(new ScopeDefinition(scopeName, onlyForLoggedInUsers)).
+                        withScopes(aScopeDefinitionOnlyForLoggedInUsers(scopeName)).
                         build()));
 }
 ```
