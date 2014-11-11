@@ -1,33 +1,19 @@
 # Integrate Laboratory (petri client) into your app
 
-* Laboratory is supported for any Spring based application  
-(If you need anything else, checkout the code of petri-spring-integration for inspiration or contact us to discuss)  
+* Laboratory is supported for any servlet-api based application:
 </br>
 
-* add petri-core dependency to your pom
+* Add petri-core dependency to your pom
 
 ```
 <dependency>
-	<groupId>com.wixpress.common</groupId>
+    <groupId>com.wixpress.common</groupId>
     <artifactId>wix-petri-core</artifactId>
+    <version>[insert version here]</version>
 </dependency>
  ```
-* add petri-spring-integration dependency to your pom
-    
 
-```
-<dependency>
- 	<groupId>com.wixpress.common</groupId>
-    <artifactId>petri-spring-integration</artifactId>   
-</dependency>
-```
-* add the LaboratoryConfig to your applicationContext
-
-```
- <bean class="com.wixpress.petri.laboratory.LaboratoryConfig"/>
-```
-
-* Create a 'laboratory.properties' file under you resources folder, with values matching your installed Petri server:
+ * Create a 'laboratory.properties' file under you WEB-INF folder, with values matching your installed Petri server:
  
 ```
     petri.url=http://<sever>:<port>/petri/api    
@@ -37,23 +23,41 @@
 ```
     <filter>
         <filter-name>laboratoryFilter</filter-name>
-        <filter-class>org.springframework.web.filter.DelegatingFilterProxy</filter-class>
+        <filter-class>com.wixpress.petri.laboratory.http.LaboratoryFilter</filter-class>
+        <init-param>
+            <param-name>laboratoryConfig</param-name>
+            <param-value>/WEB-INF/laboratory.properties</param-value>
+        </init-param>
     </filter>
 
     <filter-mapping>
         <filter-name>laboratoryFilter</filter-name>
         <url-pattern>/*</url-pattern>
     </filter-mapping>
-
-    <listener>
-        <listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
-    </listener>
-
-    <listener>
-        <listener-class>org.springframework.web.context.request.RequestContextListener</listener-class>
-    </listener>
 ```
 
+### Integration with Spring MVC
+
+* add petri-spring-integration dependency to your pom
+
+```
+<dependency>
+    <groupId>com.wixpress.common</groupId>
+    <artifactId>petri-spring-integration</artifactId>   
+</dependency>
+```
+
+* Add the LaboratoryConfig spring configuration to your applicationContext
+
+```
+ <bean class="com.wixpress.petri.laboratory.LaboratoryConfig"/>
+```
+
+
 * Take a look at the [sample-petri-app](https://github.com/wix/petri/tree/master/sample-petri-app) project for a full example
+
+
+
+
 
 </br>
