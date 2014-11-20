@@ -7,3 +7,4 @@ Welcome to the petri wiki!
 Perti is a holistic experiment infrastructure that covers the lifecycle of product experimenting.
 
 [Introduction to Petri](https://github.com/wix/petri/wiki/PETRI)
+[QuickStart Guide](https://github.com/wix/petri/wiki/Quickstart-Guide)
