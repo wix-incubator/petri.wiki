@@ -1,3 +1,4 @@
+# For creating/updating experiments
 * If you're using some json-rpc client, you can issue http requests to 'http://ip:port/petri/api' (following json rpc protocol)
 (all times are utc timedates)
 
@@ -55,4 +56,25 @@
   
 
 * if you're using a java client, you can use the builder classes to create the objects, then call FullPetriClient methods with these objects, as described [here](https://github.com/wix/petri/wiki/Creating-a-Petri-BackOffice-app)
+
+# For creating/updating specs:
+call ```void addSpecs(List<ExperimentSpec> expectedSpecs);```
+
+or json with an array of these objects:
+
+```json   
+    {
+    "creationDate" : "2014-01-09T13:11:26.846Z",
+    "updateDate" : "2014-01-09T13:11:26.846Z",
+    "key" : "experimentKey",
+    "owner" : "someone@wix.com",
+    "persistent" : true,
+    "testGroups" : [ "old", "new" ],
+    "scopes" : [ {
+      "name" : "your-product",
+      "onlyForLoggedInUsers" : true
+    }]
+}
+```
+
 
