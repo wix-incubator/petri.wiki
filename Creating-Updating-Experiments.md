@@ -35,7 +35,7 @@ method 'insertExperiment' accepts this json:
 }
 ```
 
-method updateExperiment receives the same, but wrapped in:
+method 'updateExperiment' receives the same, but wrapped in:
 
 ```json
     {
