@@ -3,7 +3,7 @@
 
     * method 'insertExperiment' accepts this json:
 
-```json
+    ```json
     {    
       "key" : "experimentKey",
       "fromSpec" : true,
@@ -35,11 +35,10 @@
 }
 ```
 
-
     * method 'updateExperiment' receives the same, but wrapped in:
 
 
-```json
+    ```json
     {
 "id" : 6221,
     "lastUpdated" : "2014-11-05T15:37:00.000Z",
