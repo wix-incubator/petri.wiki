@@ -1,5 +1,5 @@
 If you're using some json-rpc client, you can issue http requests (following json rpc protocol)
-(all times are utc timedatez)
+(all times are utc timedates)
 
 method 'insertExperiment' accepts this json:
 
@@ -40,9 +40,9 @@ method updateExperiment receives the same, but wrapped in:
 ```json
     {
 "id" : 6221,
-    "lastUpdated" : "experimentKey",
+    "lastUpdated" : "2014-11-05T15:37:00.000Z",
     "experimentSnapshot" : {
-             "key" : "specs.UseDocumentResolvingCache",
+             "key" : "experimentKey",
              "fromSpec" : true,
              "etc" : "etc"
      }
