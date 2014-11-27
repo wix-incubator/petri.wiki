@@ -1,0 +1,53 @@
+If you're using some json-rpc client, you can issue http requests (following json rpc protocol)
+(all times are utc timedatez)
+
+method 'insertExperiment' accepts this json:
+
+```json
+    {    
+      "key" : "experimentKey",
+      "fromSpec" : true,
+      "creationDate" : "2014-11-05T15:32:29.451Z", 
+      "description" : "some description",
+      "startDate" : "2014-11-05T15:37:00.000Z",
+      "endDate" : "2015-11-05T15:34:00.000Z",
+      "groups" : [ {
+        "id" : 1,
+        "chunk" : 0,
+        "value" : "false"
+      }, {
+        "id" : 2,
+        "chunk" : 100,
+        "value" : "true"
+      } ],
+      "scope" : "sub-product-tag",
+      "paused" : false,
+      "name" : "some human readable name",
+      "creator" : "someone@wix.com",
+      "featureToggle" : true,
+      "originalId" : 0,
+      "linkedId" : 0,
+      "persistent" : true,
+      "filters" : [ ],
+      "onlyForLoggedInUsers" : false,
+      "comment" : "",
+      "updater" : "someone@wix.com"
+}
+```
+
+method updateExperiment receives the same, but wrapped in:
+
+```json
+    {
+"id" : 6221,
+    "lastUpdated" : "experimentKey",
+    "experimentSnapshot" : {
+             "key" : "specs.UseDocumentResolvingCache",
+             "fromSpec" : true,
+             "etc" : "etc"
+     }
+}
+```
+  
+
+if you're using a java client, you can use the builder classes to create the objects, then call FullPetriClient methods with these objects, as described [here](https://github.com/wix/petri/wiki/Creating-a-Petri-BackOffice-app)
