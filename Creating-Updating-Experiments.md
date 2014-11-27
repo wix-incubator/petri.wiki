@@ -1,7 +1,7 @@
 * If you're using some json-rpc client, you can issue http requests (following json rpc protocol)
 (all times are utc timedates)
 
-** method 'insertExperiment' accepts this json:
+    * method 'insertExperiment' accepts this json:
 
 ```json
     {    
@@ -35,7 +35,9 @@
 }
 ```
 
-**method 'updateExperiment' receives the same, but wrapped in:
+
+    * method 'updateExperiment' receives the same, but wrapped in:
+
 
 ```json
     {
@@ -50,8 +52,7 @@
 }
 ```
 
-make sure the originalId field contains the id of the experiment
-(and link here to page explaining about expand and what this field can actually do!)
+    * make sure the originalId field contains the id of the experiment(and link here to page explaining about expand and what this field can actually do!)
   
 
 * if you're using a java client, you can use the builder classes to create the objects, then call FullPetriClient methods with these objects, as described [here](https://github.com/wix/petri/wiki/Creating-a-Petri-BackOffice-app)
