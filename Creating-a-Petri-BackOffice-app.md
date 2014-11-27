@@ -18,10 +18,10 @@ In order to create and modify experiment you will need to create a backoffice ap
 </dependency>
 ```
 
-* Create an instance of PetriClient pointing to your Petri Server 
+* Create an instance of FullPetriClient pointing to your Petri Server 
 
 ```java
-PetriClient  petriClient = PetriRPCClient.makeFor("http://localhost:9901/petri/api");
+FullPetriClient  petriClient = PetriRPCClient.makeFor("http://localhost:9901/petri/api");
 ```
 
 * Create a spec definition for your experiment 
