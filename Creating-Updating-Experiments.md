@@ -44,10 +44,13 @@ method 'updateExperiment' receives the same, but wrapped in:
     "experimentSnapshot" : {
              "key" : "experimentKey",
              "fromSpec" : true,
-             "etc" : "etc"
+             "etc" : "etc",
+             "originalId" : 6221,
      }
 }
 ```
+make sure the originalId field contains the id of the xperiment
+(and link here to page explaining about expand and what this field can actually do!)
   
 
 if you're using a java client, you can use the builder classes to create the objects, then call FullPetriClient methods with these objects, as described [here](https://github.com/wix/petri/wiki/Creating-a-Petri-BackOffice-app)
