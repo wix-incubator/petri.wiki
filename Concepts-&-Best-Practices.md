@@ -2,4 +2,6 @@
 
 [Registered vs. Non Registered Users](https://github.com/wix/petri/wiki/Registered-vs.-Non-Registered-Users)
 
+
+[Experiments](https://github.com/wix/petri/wiki/Experiments)
 [Expanding experiments](https://github.com/wix/petri/wiki/'Expanding'-experiments)
