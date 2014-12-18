@@ -1,0 +1,1 @@
+placeholder for describing how users can extend the system with their own filter types (and how to pass custom context)
