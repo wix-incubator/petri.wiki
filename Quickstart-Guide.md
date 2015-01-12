@@ -4,3 +4,5 @@ There are 3 steps required to get Petri running on your environment
 ### Step 2 : [Creating a Petri BackOffice app] (https://github.com/wix/petri/wiki/Creating-a-Petri-BackOffice-app)
 
 ### Step 3 : [Integrating Petri into your app] (https://github.com/wix/petri/wiki/Integrating-Petri-into-your-app)
+
+###### (Or, alternatively, [Use Laboratory as a Service](https://github.com/wix/petri/wiki/Using-Laboratory-as-a-Service))
