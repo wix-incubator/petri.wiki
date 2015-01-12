@@ -1,7 +1,8 @@
 # Integrate Laboratory (petri client) into your app
 
 * Laboratory is supported for any servlet-api based application:
-</br>
+
+    (If you want to use it from a different type of app please read this : [Laboratory as a Service](https://github.com/wix/petri/wiki/Using-Laboratory-as-a-Service))  
 
 * Add petri-core dependency to your pom
 
