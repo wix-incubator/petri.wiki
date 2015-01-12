@@ -8,8 +8,4 @@
 
 [Supplying Override Value](https://github.com/wix/petri/wiki/Overriding-the-value-of-a-specific-experiment)
 
----------------------------
-
-[Filters](https://github.com/wix/petri/wiki/Filters)
-
 [Custom Filters](https://github.com/wix/petri/wiki/Custom-Filters)
