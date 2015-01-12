@@ -4,6 +4,8 @@
 
 [Registered vs. Non Registered Users](https://github.com/wix/petri/wiki/Registered-vs.-Non-Registered-Users)
 
+[Supplying Override Value](https://github.com/wix/petri/wiki/Overriding-the-value-of-a-specifc-experiment)
+
 ---------------------------
 
 [Expanding experiments](https://github.com/wix/petri/wiki/'Expanding'-experiments)
@@ -12,4 +14,3 @@
 
 [Custom Filters](https://github.com/wix/petri/wiki/Custom-Filters)
 
-[Persistent user experience / Cookie values / override options](https://github.com/wix/petri/wiki/Persistent-user-experience---Cookie-values---override-options)
