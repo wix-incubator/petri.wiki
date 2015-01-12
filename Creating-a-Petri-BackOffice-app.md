@@ -1,4 +1,5 @@
-In order to create and modify experiment you will need to create a backoffice app  
+In order to create and modify experiments and specs you will need to create a backoffice app  
+(if you prefer to write it in a non-JVM language, see [the jsons here](https://github.com/wix/petri/wiki/Creating-&-Updating-Experiments-&-Specs)
 
 * add petri-core dependency to your pom
 
@@ -21,7 +22,7 @@ In order to create and modify experiment you will need to create a backoffice ap
 * Create an instance of FullPetriClient pointing to your Petri Server 
 
 ```java
-FullPetriClient  petriClient = PetriRPCClient.makeFor("http://localhost:9901/petri/api");
+FullPetriClient  petriClient = PetriRPCClient.makeFullClientFor("http://localhost:9901/petri/full_api");
 ```
 
 * Create a spec definition for your experiment 
