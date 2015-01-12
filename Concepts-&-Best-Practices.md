@@ -1,4 +1,4 @@
-[Experiment Specs](https://github.com/wix/petri/wiki/Experiments-Specs)
+[Experiment Specs](https://github.com/wix/petri/wiki/Experiment-Specs)
 
 [Experiments](https://github.com/wix/petri/wiki/Experiments)
 
