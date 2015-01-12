@@ -3,9 +3,14 @@ Read [this](https://github.com/wix/petri/wiki/PETRI-System-Components) for a gen
 If you don't run a JVM application you can call PETRI server to perform the experiment for you and get the resulting test group/s via REST api.
 This can be achieved by simply deploying the [sample app](https://github.com/wix/petri/tree/master/sample-petri-app) 
 
-If you use this setup, it is important that you understand how laboratory reads and writes context:
+##### If you use this setup, it is important that you understand how laboratory reads and writes context:  
+
 - relevant context is read from the http request (user id, language etc). See the [relevant code](https://github.com/wix/petri/blob/master/petri-spring-integration/src/main/java/com/wixpress/petri/laboratory/HttpRequestUserInfoExtractor.java) for exact header/cookie/param names
 - previous conduction values are read from [petri's cookie](https://github.com/wix/petri/wiki/Persistent-user-experience---Cookie-values---override-options) - so consistent experience is maintained per user
 - conduction values (where relevant) may be written back to the cookies.
 
-This means that using 
+##### This means that you have two options of using this service:
+- for issuing calls directly from your client code / the browser
+- from your non-JVM app, and then you might want to pass some of the context to the request (add the userId param for example, or the previous conduction value from the cookie). If you <b>are</b> using a JVM app, go [this way](https://github.com/wix/petri/wiki/Integrating-Petri-into-your-app)
+
+(Upcoming feature - You also have the option of passing any additional url params to the 'conductExperimentWithCustomContext' method  on the SampleAppController, and writing your own [custom filters](https://github.com/wix/petri/wiki/Custom-Filters) that can use this data to perform their logic. (see example in the e2e-tests))
