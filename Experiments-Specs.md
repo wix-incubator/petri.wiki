@@ -72,7 +72,7 @@ The effort of implementing enforcment of specs returns itself very quickly.
 Another great benefit of specs is that this makes a good process - the product manager and the developer have to sit down together and define what makes sense for this experiment at the earliest possible stage of developing the feature.
 
 ## Another important reason to use specs
-Specs also help you define the correct scope of the experiment (link here) - which is very important for correctness. 
+Specs also help you define the [correct scope of the experiment](https://github.com/wix/petri/wiki/Registered-vs.-Non-Registered-Users) - which is very important for correctness. 
 
 
 
