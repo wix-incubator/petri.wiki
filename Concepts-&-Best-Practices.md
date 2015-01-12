@@ -13,5 +13,3 @@
 [Filters](https://github.com/wix/petri/wiki/Filters)
 
 [Custom Filters](https://github.com/wix/petri/wiki/Custom-Filters)
-
-[Expanding experiments](https://github.com/wix/petri/wiki/'Expanding'-experiments)
