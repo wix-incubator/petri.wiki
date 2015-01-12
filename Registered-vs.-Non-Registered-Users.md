@@ -6,7 +6,7 @@ Trying to call the 'build' method without setting this field will result in
 ```IllegalArgumentException("an experiment cannot be created without specifying the onlyForLoggedInUsers field");```
 
 ### What value should you set 
-1. Use ```true``` if - the experiment is conducted only for logged in users - i.e in an area if your product where it is garaunteed that the user is identified (for example the user's dasboard)
+1. Use ```true``` if - the experiment is conducted only for logged in users - i.e in an area in your product where it is garaunteed that the user is identified (for example the user's dasboard)
 2. Use ```false``` if - the experiment can be conducted for non-logged in users (for exmaple in your landing pages)
 
 ### Specifying correct values via experiment specs
