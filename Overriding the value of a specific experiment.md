@@ -5,4 +5,4 @@ when an experiment exists on a given key ('The-Key'), even if it has 100% for th
 
 for overriding multiple experiments concatenate them : "?petri_ovr=The-Key:The-Value;Other-Key:Other-Value"
 
-* The value must be a valid value, i.e be one of the testgroups defined on the experiment
+\* The value must be a valid value, i.e be one of the testgroups defined on the experiment
