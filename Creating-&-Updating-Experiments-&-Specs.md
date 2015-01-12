@@ -1,5 +1,5 @@
 # For creating/updating experiments
-* If you're using some json-rpc client, you can issue http requests to 'http://ip:port/petri/api' (following json rpc protocol)
+* If you're using some json-rpc client, you can issue http requests to 'http://ip:port/petri/full_api' (following json rpc protocol)
 (all times are utc timedates)
 
     * method 'insertExperiment' accepts this json:
