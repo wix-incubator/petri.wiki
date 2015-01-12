@@ -11,3 +11,5 @@ Perti is a holistic experiment infrastructure that covers the lifecycle of produ
 [Concepts and Best Practices](https://github.com/wix/petri/wiki/Concepts-&-Best-Practices)
 
 [QuickStart Guide](https://github.com/wix/petri/wiki/Quickstart-Guide)
+
+[Architecture overview](https://github.com/wix/petri/wiki/PETRI-System-Components)
