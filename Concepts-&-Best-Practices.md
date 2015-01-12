@@ -4,7 +4,7 @@
 
 [Registered vs. Non Registered Users](https://github.com/wix/petri/wiki/Registered-vs.-Non-Registered-Users)
 
-[Supplying Override Value](https://github.com/wix/petri/wiki/Overriding-the-value-of-a-specifc-experiment)
+[Supplying Override Value](https://github.com/wix/petri/wiki/Overriding-the-value-of-a-specific-experiment)
 
 ---------------------------
 
