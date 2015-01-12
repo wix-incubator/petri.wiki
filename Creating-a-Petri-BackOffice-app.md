@@ -25,7 +25,7 @@ In order to create and modify experiments and specs you will need to create a ba
 FullPetriClient  petriClient = PetriRPCClient.makeFullClientFor("http://localhost:9901/petri/full_api");
 ```
 
-* Create a spec definition for your experiment 
+* Create a spec definition for your experiment (Or better yet, read [this](https://github.com/wix/petri/wiki/Experiment-Specs), then add the specs to your code and trigger spec scanning when needed)
 
 ```java
 private  void createSpec(String specKey, List<String> testGroupValues, String scopeName) {
