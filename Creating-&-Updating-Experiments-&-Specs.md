@@ -54,7 +54,7 @@
 }
 ```
 
-    * make sure the originalId field contains the id of the experiment [and read this](https://github.com/wix/petri/wiki/'Expanding'-experiments) before 
+    
 
 # For creating/updating specs:
 call ```void addSpecs(List<ExperimentSpec> expectedSpecs);```
