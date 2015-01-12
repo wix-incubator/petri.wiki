@@ -4,6 +4,8 @@
 
 [Registered vs. Non Registered Users](https://github.com/wix/petri/wiki/Registered-vs.-Non-Registered-Users)
 
+[Calling the conduct API](https://github.com/wix/petri/wiki/Laboratory-API)
+
 [Supplying Override Value](https://github.com/wix/petri/wiki/Overriding-the-value-of-a-specific-experiment)
 
 ---------------------------
