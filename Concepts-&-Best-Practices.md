@@ -11,3 +11,5 @@
 [Filters](https://github.com/wix/petri/wiki/Filters)
 
 [Custom Filters](https://github.com/wix/petri/wiki/Custom-Filters)
+
+[Persistent user experience / Cookie values / override options](https://github.com/wix/petri/wiki/Persistent-user-experience---Cookie-values---override-options)
