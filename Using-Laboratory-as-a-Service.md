@@ -13,4 +13,3 @@ This can be achieved by simply deploying the [sample app](https://github.com/wix
 - for issuing calls directly from your client code / the browser
 - from your non-JVM app, and then you might want to pass some of the context to the request (add the userId param for example, or the previous conduction value from the cookie). If you <b>are</b> using a JVM app, go [this way](https://github.com/wix/petri/wiki/Integrating-Petri-into-your-app)
 
-(Upcoming feature - You also have the option of passing any additional url params to the 'conductExperimentWithCustomContext' method  on the SampleAppController, and writing your own [custom filters](https://github.com/wix/petri/wiki/Custom-Filters) that can use this data to perform their logic. (see example in the e2e-tests))
