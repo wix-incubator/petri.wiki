@@ -15,7 +15,7 @@ In order to create and modify experiments and specs you will need to create a ba
 ```
 <dependency>
  	<groupId>com.wixpress.common</groupId>
-    <artifactId>petri-spring-integration</artifactId>   
+    <artifactId>petri-servlet-api-integration</artifactId>   
 </dependency>
 ```
 
