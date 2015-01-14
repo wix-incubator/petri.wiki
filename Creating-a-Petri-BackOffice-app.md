@@ -9,7 +9,7 @@ In order to create and modify experiments and specs you will need to create a ba
     <artifactId>wix-petri-core</artifactId>
 </dependency>
  ```
-* add petri-spring-integration dependency to your pom
+* add petri-servlet-api-integration dependency to your pom
     
 
 ```
