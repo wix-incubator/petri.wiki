@@ -17,8 +17,8 @@ CREATE TABLE specs (id INT PRIMARY KEY AUTO_INCREMENT, fqn VARCHAR (255) NOT NUL
 
 
 ```
-	cp petri-spring-integration/target/petri-spring-integration-1.19.0-SNAPSHOT.jar
-    cp -r petri-spring-integration/target/lib .
+	cp petri-servlet-api-integration/target/petri-servlet-api-integration-1.19.0-SNAPSHOT.jar
+    cp -r petri-servlet-api-integration/target/lib .
 ```
   
 * create a 'petri.properties' file (values should match your db  and the port the server will receive rpc calls on )
@@ -31,7 +31,7 @@ CREATE TABLE specs (id INT PRIMARY KEY AUTO_INCREMENT, fqn VARCHAR (255) NOT NUL
     server.port : <int>
 ```
 
-* Run the server : `java -jar petri-spring-integration-1.19.0-SNAPSHOT.jar`
+* Run the server : `java -jar petri-servlet-api-integration-1.19.0-SNAPSHOT.jar`
 
 </br>
 </br>
