@@ -37,14 +37,14 @@
     </filter-mapping>
 ```
 
-### Integration with Spring MVC
+### Integration with Servlet API
 
-* add petri-spring-integration dependency to your pom
+* add petri-servlet-api-integration dependency to your pom
 
 ```
 <dependency>
     <groupId>com.wixpress.common</groupId>
-    <artifactId>petri-spring-integration</artifactId>   
+    <artifactId>petri-servlet-api-integration</artifactId>   
 </dependency>
 ```
 
