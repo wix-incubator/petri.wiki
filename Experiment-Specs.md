@@ -68,7 +68,7 @@ Our best practice is to only allow creating experiments based on existing specs,
 
 This best practice has emereged as a lesson learnt from cases of hunting down experiments that did not seem to be working. 
 
-The effort of implementing enforcment of specs returns itself very quickly.
+The effort of implementing enforcement of specs pays off very quickly.
 Another great benefit of specs is that this makes a good process - the product manager and the developer have to sit down together and define what makes sense for this experiment at the earliest possible stage of developing the feature.
 
 ## Another important reason to use specs
