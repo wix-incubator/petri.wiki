@@ -4,7 +4,7 @@
   - the class should implement the [Filter](https://github.com/wix/petri/blob/master/wix-petri-core/src/main/java/com/wixpress/petri/experiments/domain/Filter.java) interface 
   - the class should define the '@FilterTypeName("id")' annotation
 
-* see example [here](https://github.com/wix/petri/blob/master/wix-petri-core/src/test/java/filters/AdditionalFilter.java) 
+* see examples [here](https://github.com/wix/petri/blob/master/wix-petri-core/src/test/java/filters/AdditionalFilter.java) and [here](https://github.com/wix/petri/blob/2c31c03a47dcf00466fc812834b5c7abdc3271ae/sample-extended-filters/src/main/java/filters/CustomUserTypeFilter.java)
 
 #### another option is to add a jar containing your custom filters - This option is convenient if you are using the [Laboratory as a Service] (https://github.com/wix/petri/wiki/Using-Laboratory-as-a-Service).
   - create a directory called ' petri-plugins' in the same location as you [installed the server](https://github.com/wix/petri/wiki/Installing-Petri-Server)
