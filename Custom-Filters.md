@@ -8,5 +8,6 @@
 
 #### another option is to add a jar containing your custom filters - This option is convenient if you are using the [Laboratory as a Service] (https://github.com/wix/petri/wiki/Using-Laboratory-as-a-Service).
   - create a directory called ' petri-plugins' in the same location as you [installed the server](https://github.com/wix/petri/wiki/Installing-Petri-Server)
-  - any jar containing 'extended-filters' in it's name will be scanned for filters
-  - filters should follow the same guidelines as in the above section
+    - any jar containing 'extended-filters' in it's name will be scanned for filters
+    - filters should follow the same guidelines as in the above section
+  - do the same in the location where you installed the 'Laboratory Service'
