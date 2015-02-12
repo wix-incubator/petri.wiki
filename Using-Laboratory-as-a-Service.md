@@ -1,7 +1,8 @@
 Read [this](https://github.com/wix/petri/wiki/PETRI-System-Components) for a general overview of the system's architecture.
 
 If you don't run a JVM application you can call PETRI server to perform the experiment for you and get the resulting test group/s via REST api.
-This can be achieved by simply deploying the [sample app] (https://github.com/wix/petri/tree/master/sample-petri-app) (url is defined in laboratory.properties under the WEB-INF folder)
+This can be achieved by simply deploying the [sample app] (https://github.com/wix/petri/tree/master/sample-petri-app)  
+(url is defined in laboratory.properties under the WEB-INF folder)
 
 ##### If you use this setup, it is important that you understand how laboratory reads and writes context:  
 
