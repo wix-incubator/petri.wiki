@@ -4,15 +4,14 @@
 
     (If you want to use it from a different type of app please read this : [Laboratory as a Service](https://github.com/wix/petri/wiki/Using-Laboratory-as-a-Service))  
 
-* Add petri-core dependency to your pom
+* add petri-servlet-api-integration dependency to your pom
 
 ```
 <dependency>
     <groupId>com.wixpress.common</groupId>
-    <artifactId>wix-petri-core</artifactId>
-    <version>[insert version here]</version>
+    <artifactId>petri-servlet-api-integration</artifactId>   
 </dependency>
- ```
+```
 
  * Create a 'laboratory.properties' file under you WEB-INF folder, with values matching your installed Petri server:
  
@@ -35,17 +34,6 @@
         <filter-name>laboratoryFilter</filter-name>
         <url-pattern>/*</url-pattern>
     </filter-mapping>
-```
-
-### Integration with Servlet API
-
-* add petri-servlet-api-integration dependency to your pom
-
-```
-<dependency>
-    <groupId>com.wixpress.common</groupId>
-    <artifactId>petri-servlet-api-integration</artifactId>   
-</dependency>
 ```
 
 * Add the LaboratoryConfig spring configuration to your applicationContext
