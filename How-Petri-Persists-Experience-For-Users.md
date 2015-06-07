@@ -1,6 +1,7 @@
-  - "useragent" - a machine/browser
+\* "useragent" - a machine/browser
 
-  - Cookies are necessary to provide stickiness for users.
+### Cookies
+  - Cookies are used to provide stickiness for users.
 I.e , if a user receives b they should continue to do so on the next visit.
 
   - For anonymous users, the conduction is random, and the best we can do is save cookies.
@@ -16,13 +17,14 @@ The reason the anonymous must be saved separately even when a user is logged in 
 (And without the uid we wouldn't know which cookie to read)
 
 
-  - The problem - When an experiment is paused, stickiness may be lost (if a user changed useragents).
+### The problem
+When an experiment is paused, stickiness may be lost (if a user changed useragents).
 In order to solve this you can enable server side state.
 
-  - **The tradeoff**
-Cookies: no overhead, but you may loose stickiness sometimes (when an experiment is paused and a registered user changes the useragent).
-Server side state: overhead of another hop (or two) , but you gain correctness
-See (here)[https://github.com/wix/petri/wiki/Integrating-Petri-into-your-app] for how to config your app to use server side state. Default is 'off'.
+### **The tradeoff**
+  - Cookies: no overhead, but you may loose stickiness sometimes (when an experiment is paused and a registered user changes the useragent).
+  - Server side state: overhead of another hop (or two) , but you gain correctness
+See [here](https://github.com/wix/petri/wiki/Integrating-Petri-into-your-app) for how to config your app to use server side state. Default is 'off'.
 
   - Therefore, you probably want the server side state to happen only for registered users for experiments in registered scope.
 This allows any 'public' segment to retain its SLA and not pay the overhead.
