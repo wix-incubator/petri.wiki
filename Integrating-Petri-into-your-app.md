@@ -16,7 +16,7 @@
  * Create a 'laboratory.properties' file under you WEB-INF folder, with values matching your installed Petri server:
  
 ```
-    petri.url=http://<sever>:<port>/petri/api   
+    petri.url=http://<sever>:<port>/petri  
     petri.writeStateToServer = true (if you want this. read here for more info) 
 ```
 
