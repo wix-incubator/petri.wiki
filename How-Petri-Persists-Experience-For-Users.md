@@ -26,8 +26,7 @@ In order to solve this you can enable server side state.
   - Server side state: overhead of another hop (for read, if conduction occurs then another for write) , but you gain correctness
 See [here](https://github.com/wix/petri/wiki/Integrating-Petri-into-your-app) for how to config your app to use server side state. Default is 'off'.
 
-  - Therefore, you probably want the server side state to happen only for registered users for experiments in registered scope.
-This allows any 'public' segment to retain its SLA and not pay the overhead.
+  - Therefore, you probably want to configure the server side state only for appropriate services (probably in your 'registered users' segment, thus allowing any 'public' segment to retain its SLA and not pay the overhead).
 
 
   - Petri's implementation tries to save overhead wherever possible:
