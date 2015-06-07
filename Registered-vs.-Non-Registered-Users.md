@@ -25,4 +25,4 @@ The name/tag of the scope can be used for tagging of specs and easy filtering in
 
 
 
-For a deeper explanation on what this field means and why it is mandatory, (link here) see 'some very cool insight into how Petri works...'
+For a deeper explanation on what this field means and why it is mandatory [read here](https://github.com/wix/petri/wiki/How-Petri-Persists-Experience-For-Users)
