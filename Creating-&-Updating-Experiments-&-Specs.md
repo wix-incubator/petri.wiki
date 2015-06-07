@@ -34,7 +34,8 @@
       "filters" : [ ],
       "onlyForLoggedInUsers" : false,
       "comment" : "",
-      "updater" : "someone@wix.com"
+      "updater" : "someone@wix.com",
+      "conductLimit" : 0
 }
 ```
 
