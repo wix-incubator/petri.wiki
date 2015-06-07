@@ -17,7 +17,7 @@
  
 ```
     petri.url=http://<sever>:<port>/petri  
-    petri.writeStateToServer = true (if you want this. read here for more info) 
+    petri.writeStateToServer = true (if you want this. read [here](https://github.com/wix/petri/wiki/How-Petri-Persists-Experience-For-Users) for more info) 
 ```
 
 * Add the following filters to your web.xml file 
