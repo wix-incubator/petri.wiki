@@ -12,8 +12,8 @@ Since this is consistent, you might think we don't need to save the cookie, but 
 
   - The cookies are saved separately.
 One for anonymous experiments (shared by all anonymous users / experiments) on a given useragent, and another one per uid.
-The reason for this 'per uid' - so every user receives their very own unique experience, regardless of other users sharing this useragent (think shared household, two sisters with different accounts).
-The reason the anonymous must be saved separately even when a user is logged in - because if and when the user logs out we still want the 'anonymous experiments' to retain stickiness
+    - The reason for this 'per uid' - so every user receives their very own unique experience, regardless of other users sharing this useragent (think shared household, two people with different accounts).
+    - The reason the anonymous must be saved separately even when a user is logged in - because if and when the user logs out we still want the 'anonymous experiments' to retain stickiness
 (And without the uid we wouldn't know which cookie to read)
 
 
@@ -21,14 +21,17 @@ The reason the anonymous must be saved separately even when a user is logged in 
 When an experiment is paused, stickiness may be lost (if a user changed useragents).
 In order to solve this you can enable server side state.
 
-### **The tradeoff**
+### The tradeoff
   - Cookies: no overhead, but you may loose stickiness sometimes (when an experiment is paused and a registered user changes the useragent).
-  - Server side state: overhead of another hop (or two) , but you gain correctness
+  - Server side state: overhead of another hop (for read, if conduction occurs then another for write) , but you gain correctness
 See [here](https://github.com/wix/petri/wiki/Integrating-Petri-into-your-app) for how to config your app to use server side state. Default is 'off'.
 
   - Therefore, you probably want the server side state to happen only for registered users for experiments in registered scope.
 This allows any 'public' segment to retain its SLA and not pay the overhead.
 
 
-  - Cookies override db state - so if cookie exist - we can avoid the extra hop.
-If a conduction was made, also write state back to db (an async call, so user request returns immediately).
+  - Petri's implementation tries to save overhead wherever possible:
+    - Cookies override db state - so if cookie exists - the extra hop is avoided.
+    - If a conduction was made, write state back to db as an async call, so user request returns immediately.
+    - State is read from server iff conduction is on registered scope and it is an a/b test (not feature toggle) and  if a user exists in context etc.
+    - when using the 'conductAllByScope' api state is brought once for all experiments.
