@@ -30,7 +30,7 @@ It is easiest to explain with a sample:
            build());
 ```
 
-3. Use Laboratory's safe conudct API:
+3. Use Laboratory's safe conduct API:
 
 ```
     return laboratory.conductExperiment(ButtonColorSpec.class, "yellow");
@@ -52,7 +52,7 @@ The above could also be achieved by the following steps:
            build());
 ```
 
-2. Use Laboratory's free text conudct API:
+2. Use Laboratory's free text conduct API:
 
 ``` 
     return laboratory.conductExperiment("ButtonColorSpec"", "yellow");
@@ -64,9 +64,9 @@ Because using the spec eliminates the possibility of typos:
 - There cannot be a mismatch between the key used to create an experiment and the key used when conducting it.
 - There can also be no mismatch between tesgroup values used to create an experiment and the testgroup values the code refers to.
 
-Our best practice is to only allow creating experiments based on existing specs, excpet for specific use cases where free text keys and/or values are absoultely necessary (link here - see here for some examples of such use-cases).
+Our best practice is to only allow creating experiments based on existing specs, except for specific use cases where free text keys and/or values are absolutely necessary (link here - see here for some examples of such use-cases).
 
-This best practice has emereged as a lesson learnt from cases of hunting down experiments that did not seem to be working. 
+This best practice has emerged as a lesson learnt from cases of hunting down experiments that did not seem to be working. 
 
 The effort of implementing enforcement of specs pays off very quickly.
 Another great benefit of specs is that this makes a good process - the product manager and the developer have to sit down together and define what makes sense for this experiment at the earliest possible stage of developing the feature.
