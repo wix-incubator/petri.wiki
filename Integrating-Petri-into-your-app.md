@@ -4,12 +4,12 @@
 
     (If you want to use it from a different type of app please read this : [Laboratory as a Service](https://github.com/wix/petri/wiki/Using-Laboratory-as-a-Service))  
 
-* add petri-servlet-api-integration dependency to your pom
+* add laboratory-servlet-api-integration dependency to your pom
 
 ```
 <dependency>
     <groupId>com.wixpress.common</groupId>
-    <artifactId>petri-servlet-api-integration</artifactId>   
+    <artifactId>laboratory-servlet-api-integration</artifactId>   
 </dependency>
 ```
 
