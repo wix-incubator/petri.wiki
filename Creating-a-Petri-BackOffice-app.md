@@ -9,13 +9,13 @@ In order to create and modify experiments and specs you will need to create a ba
     <artifactId>wix-petri-core</artifactId>
 </dependency>
  ```
-* add petri-servlet-api-integration dependency to your pom
+* add laboratory-servlet-api-integration dependency to your pom
     
 
 ```
 <dependency>
  	<groupId>com.wixpress.common</groupId>
-    <artifactId>petri-servlet-api-integration</artifactId>   
+    <artifactId>laboratory-servlet-api-integration</artifactId>   
 </dependency>
 ```
 
