@@ -18,8 +18,8 @@ CREATE TABLE userState (user_id VARCHAR (50) NOT NULL, state VARCHAR (4096) , da
 
 
 ```
-	cp petri-servlet-api-integration/target/petri-servlet-api-integration-1.19.0-SNAPSHOT.jar
-    cp -r petri-servlet-api-integration/target/lib .
+	cp petri-server/target/petri-server-1.19.0-SNAPSHOT.jar
+    cp -r petri-server/target/lib .
 ```
   
 * create a 'petri.properties' file (values should match your db  and the port the server will receive rpc calls on )
@@ -32,7 +32,7 @@ CREATE TABLE userState (user_id VARCHAR (50) NOT NULL, state VARCHAR (4096) , da
     server.port : <int>
 ```
 
-* Run the server : `java -jar petri-servlet-api-integration-1.19.0-SNAPSHOT.jar`
+* Run the server : `java -jar petri-server-1.19.0-SNAPSHOT.jar`
 
 </br>
 </br>
