@@ -1,6 +1,8 @@
 ### Petri server is ready to run!
 
-download the [runnable-petri-server](http://www.nimrod.com)
+download the [runnable-petri-server](https://github.com/wix/petri/releases/download/1.0/runnable-petri-server.jar)
+
+https://github.com/wix/petri/releases/download/1.0/runnable-petri-server.jar
 
 run the server:
 ```bash
