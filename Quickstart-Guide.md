@@ -1,5 +1,8 @@
-There are 3 steps required to get Petri running on your environment 
-### Step 1 : [Installing Petri Server] (https://github.com/wix/petri/wiki/Installing-Petri-Server)
+There are 3 steps required to get Petri running on your environment
+
+### Step 1 : [Running Petri Server] (https://github.com/wix/petri/wiki/Running-Petri-Server)
+
+###### (Or, alternatively, [Installing Petri Server] (https://github.com/wix/petri/wiki/Installing-Petri-Server))
 
 ### Step 2 : [Creating a Petri BackOffice app] (https://github.com/wix/petri/wiki/Creating-a-Petri-BackOffice-app)
 
