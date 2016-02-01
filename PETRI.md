@@ -6,7 +6,7 @@ Perti is a holistic experiment infrastructure that covers the lifecycle of produ
 
 Lets start by defining our terminology:
 
-**Experiment = A method of modifying system’s behaviour based on context.**
+**Experiment = A method of modifying a system’s behaviour based on context.**
 
 **Feature Toggle / Feature Flag is a stateless experiment.**
 
@@ -15,15 +15,15 @@ Lets start by defining our terminology:
 ### How an experiment begins its life
 There are many types of experiments on a system and they may vary based on the context. 
 
-You need to understand what are you testing? What is the context of the experiment? what are the prerequisites or limitation to the experiment.
+You need to understand what you are testing, what the context of the experiment is, what the prerequisites or limitations to the experiment are.
 
-For instance is the experiment being conducted on a section of the system that a user needs to be authenticated? 
-It is being done on landing pages when visitors are anonymous?
-Are you conducting an experiment on bots when their is no human interaction?
+For instance, is the experiment being conducted on a section of the system that a user needs to be authenticated for? 
+It is being run on landing pages when visitors are anonymous?
+Are you conducting an experiment on bots when there is no human interaction?
 Is the experiment on a part of the system that is executed by a scheduler?
-Are you testing human behavior, protecting the system by doing gradual exposure to users or trying to improve performance?
+Are you testing human behavior, protecting the system by doing gradual exposure to users, or trying to improve performance?
 
-While some of these questions can be answered by a product manager who wants to do a simple A/B test, the actual person who can answer all these question is the developer who put the experiment logic in the code and knows exactly what is the context of the experiment. 
+While some of these questions can be answered by a product manager who wants to do a simple A/B test, the person who can answer all these question is the developer who implemented the experiment logic and knows exactly what the context of the experiment is. 
 
 PETRI has a concept of experiment spec. 
 **An experiment spec is the basic template of an experiment. It has all the mandatory limitation and condition on an experiment. **
