@@ -19,7 +19,7 @@ It is easiest to explain with a sample:
     }
 ```
 
-2. Create an experiment using the spec definitions:
+2. Create an experiment using the spec definition:
 
 ```
     DateTime now = new DateTime();
@@ -58,21 +58,18 @@ The above could also be achieved by the following steps:
     return laboratory.conductExperiment("ButtonColorSpec"", "yellow");
 ```
 
-#####So, why go through the added complexity of using specs? 
-Because using the spec eliminates the possibility of typos:
+#### The benefits of using specs
 
-- There cannot be a mismatch between the key used to create an experiment and the key used when conducting it.
-- There can also be no mismatch between tesgroup values used to create an experiment and the testgroup values the code refers to.
+- Using **specs eliminates the possibility of typos**
 
-Our best practice is to only allow creating experiments based on existing specs, except for specific use cases where free text keys and/or values are absolutely necessary (link here - see here for some examples of such use-cases).
+  - There cannot be a mismatch between the key used to create an experiment and the key used when conducting it.
+  - There can also be no mismatch between testgroup values used to create an experiment and the testgroup values the code refers to.
 
-This best practice has emerged as a lesson learnt from cases of hunting down experiments that did not seem to be working. 
+> Our best practice is to allow creating experiments based on existing specs, except for specific use cases where free text keys and/or values are absolutely necessary. This best practice emerged as a lesson learned from cases of hunting down experiments that did not seem to be working. 
 
-The effort of implementing enforcement of specs pays off very quickly.
-Another great benefit of specs is that this makes a good process - the product manager and the developer have to sit down together and define what makes sense for this experiment at the earliest possible stage of developing the feature.
+- **Using specs enforces a good process**. A product manager and a developer have to sit together and define what makes sense for this experiment at the earliest possible stage of developing the feature.
 
-## Another important reason to use specs
-Specs also help you define the [correct scope of the experiment](https://github.com/wix/petri/wiki/Registered-vs.-Non-Registered-Users) - which is very important for correctness. 
+- **Specs help define the [correct scope of the experiment](https://github.com/wix/petri/wiki/Registered-vs.-Non-Registered-Users)** which is very important for correctness. 
 
 
 
@@ -91,7 +88,7 @@ You could also call the ExperimentSpecBuilder yourself:
 
 ## Creating experiments without specs
 
-By default the ExperimentSnapshotBuilder creates an experiment that must have a matching spec.
+By default, the ExperimentSnapshotBuilder creates an experiment that must have a matching spec.
 
 Creating an experiment without a matching spec will result in an error from Petri Server.
 
