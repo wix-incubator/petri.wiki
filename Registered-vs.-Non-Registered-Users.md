@@ -8,7 +8,9 @@ The ```withOnlyForLoggedInUsers``` field is needed for writing to the correct co
 ```IllegalArgumentException("an experiment cannot be created without specifying the onlyForLoggedInUsers field");```
 
 ### Setting the withOnlyForLoggedInUsers field
-Use ```true``` if the experiment is conducted only for logged in users i.e in an area in your product where it is guaranteed that the user has been identified (for example, the user's dashboard or account area). Use ```false``` if the experiment can be conducted for non-logged in users (for example, landing pages)
+Use ```true``` if the experiment is conducted only for logged in users, i.e in an area in your product where it is guaranteed that the user has been identified (for example, the user's dashboard or account area). 
+
+Use ```false``` if the experiment can be conducted for non-logged in users (for example, landing pages)
 
 ### Specifying correct values via experiment specs
 When creating a spec you have the option of calling the ```withScopes(ScopeDefinition... scopes)``` method.
