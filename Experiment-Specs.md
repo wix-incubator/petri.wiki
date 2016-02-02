@@ -2,7 +2,7 @@
 
 
 ## What are experiment specs?
-An experiment spec is a template for creating experiments.
+An experiment spec is a template for creating experiments. It defines the experiment key, test groups (possible outcomes/results), product(s) the experiment belongs to, and an owner.
 
 It is easiest to explain with a sample:
 
